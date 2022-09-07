@@ -16,7 +16,7 @@ sudo apt install libtbb-dev
 # How to build? 
 PhasicFlow uses CMake as the build system. you need to have CMake-3.22 or higher installed on your machine. you can either use the command line for setting-up the build system, or use `cmake-gui` to setup your build system through the GUI. 
 
-### Step 1:
+### Step 1: Package check
 Make sure you have installed all the required packages on your computer (tbb and CMake and compilers). 
 
 ### Step 2: Cloning Kokkos
@@ -70,7 +70,25 @@ cmake ../ -DpFlow_Build_OpenMP=On
 make install
 ```
 #### GPU build for parallel execution on CUDA-enabled GPUs
-
-
+cd ~/PhasicFlow/phasicFlow
+mkdir build
+cd build
+cmake ../ -DpFlow_Build_Cuda=On
+make install
+```
 
 After building, `bin`, `include`, and `lib` folders will be created in `~/PhasicFlow/phasicFlow/` folder. Now you are ready to use PhasicFlow.
+
+### Step 6: Testing
+In the current terminal or a new terminal enter the following command:
+`checkPhasicFlow`
+This command shows the host and device environments and software version. If PhasicFlow was build correctly, you would get the following output:
+```
+Initializing host/device execution spaces . . . 
+  Host execution space is Serial
+  Device execution space is Cuda
+
+  You are using phasicFlow v-0.1 (copyright(C): www.cemf.ir)
+
+Finalizing host/device execution space ....
+```
