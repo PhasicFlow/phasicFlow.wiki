@@ -70,6 +70,7 @@ cmake ../ -DpFlow_Build_OpenMP=On
 make install
 ```
 #### GPU build for parallel execution on CUDA-enabled GPUs
+```
 cd ~/PhasicFlow/phasicFlow
 mkdir build
 cd build
