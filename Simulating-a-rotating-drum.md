@@ -52,11 +52,12 @@ setFields
 }
 ```
 
-Enter the following command in the terminal to create the particles and store them in the `0` folder.
+Enter the following command in the terminal to create the particles and store them in `0` folder.
 
 `> particlesPhasicFlow`
  
 ### Creating geometry
+In `settings/geometryDict` file, you can provide information for creating geometry. Each simulation should have a `motionModel` that defines a model for moving the surfaces in the simulation. `rotatingAxisMotion` model defines a fixed axis which rotates around itself. `rotAxis` dictionary defines an motion component with `p1` and `p2` as the end points of the axis and `omega` as the rotation speed in rad/s. You can define more than one motion component in a simulation. 
 
 <div align="center"> 
 in <b>settings/geometryDict</b> file
@@ -77,6 +78,8 @@ rotatingAxisMotionInfo
     }
 }
 ```
+In `surfaces` dictionary you can define all the surfaces (walls) in the simulation. Two main options are available: built-in geometries in PhasicFlow, and providing surfaces with stl file. Here we use built-in geometries. In `cylinder` dictionary, a cylindrical shell with end radii, `radius1` and `radius2`, axis end points `p1` and `p2`, `material` name `prop1`, `motion` component `rotAxis` is defined. `resolution` sets number of division for the cylinder shell. `wall1` and `wall2` define two plane walls at two ends of cylindrical shell with coplanar corner points `p1`, `p2`, `p3`, and `p4`, `material` name `prop1` and `motion` component `rotAxis`.  
+
 <div align="center"> 
 in <b>settings/geometryDict</b> file
 </div>
@@ -117,6 +120,12 @@ surfaces
     }
 }
 ```
+Enter the following command in the terminal to create the geometry and store it in `0/geometry` folder.
+
+`> geometryPhasicFlow`
+
+
+
 
 ## running the case 
 
