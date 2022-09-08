@@ -1,6 +1,16 @@
 ## Problem definition
+The problem is to simulate a rotating drum with the diameter 0.24 m and the length 0.1 m rotating at 11.6 rpm. It is filled with 30,000 4-mm spherical particles. The timestep for integration is 0.00001 s.
+<div align="center"><b>
+a view of rotating drum
+
+![](https://github.com/hamidrezanorouzi/phasicFlow/blob/media/media/rotating-drum-s.png)
+</b></div>
+
+***
 
 ## Setting up the case 
+PhasicFlow simulation case setup is based on the text-based scripts that we provide in two folders located in the simulation case folder: `settings` and `caseSetup`. All the commands should be entered in the terminal while the current working directory is the simulation case folder (at the top of the `caseSetup` and `settings`). 
+
 ### Creating particles
 
 Open the file  `settings/particlesDict`. Two dictionaries, `positionParticles` and `setFields` position particles and set the field values for the particles. 
@@ -212,12 +222,12 @@ domain
 integrationMethod         AdamsBashforth2;     // integration method 
 ```
 
-## running the case 
+## Running the case 
 The solver for this simulation is `sphereGranFlow`. Enter the following command in the terminal. Depending on the computational power, it may take a few minutes to a few hours to complete. 
 
 `> sphereGranFlow`
 
-## post processing 
+## Post processing 
 After finishing the simulation, you can render the results in Paraview. To convert the results to VTK format, just enter the following command in the terminal. This will converts all the results (particles and geometry) to VTK format and store them in folder `VTK/`. 
 
 `> pFlowToVTK`
