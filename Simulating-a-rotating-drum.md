@@ -9,7 +9,9 @@ a view of rotating drum
 ***
 
 ## Setting up the case 
-PhasicFlow simulation case setup is based on the text-based scripts that we provide in two folders located in the simulation case folder: `settings` and `caseSetup`. All the commands should be entered in the terminal while the current working directory is the simulation case folder (at the top of the `caseSetup` and `settings`). 
+PhasicFlow simulation case setup is based on the text-based scripts that we provide in two folders located in the simulation case folder: `settings` and `caseSetup`. All the commands should be entered in the terminal while the current working directory is the simulation case folder (at the top of the `caseSetup` and `settings`).
+
+[Simulation case setup files can be found in tutorials folder.](./tutorials/sphereGranFlow/rotatingDrumSmall)
 
 ### Creating particles
 
