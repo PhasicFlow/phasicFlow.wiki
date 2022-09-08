@@ -56,6 +56,68 @@ Enter the following command in the terminal to create the particles and store th
 
 `> particlesPhasicFlow`
  
+### Creating geometry
+
+<div align="center"> 
+in <b>settings/geometryDict</b> file
+</div>
+
+```C++
+motionModel rotatingAxisMotion; 
+.
+.
+.
+rotatingAxisMotionInfo
+{
+    rotAxis 
+    {
+        p1 (0.0 0.0 0.0);	// first point for the axis of rotation 
+        p2 (0.0 0.0 1.0);	// second point for the axis of rotation
+        omega 1.214; 		// rotation speed (rad/s)
+    }
+}
+```
+<div align="center"> 
+in <b>settings/geometryDict</b> file
+</div>
+
+```C++
+surfaces
+{
+    cylinder
+    {
+        type cylinderWall;  // type of the wall
+        p1 (0.0 0.0 0.0);   // begin point of cylinder axis
+        p2 (0.0 0.0 0.1);   // end point of cylinder axis
+        radius1 0.12;       // radius at p1
+        radius2 0.12;       // radius at p2
+        resolution 24;      // number of divisions
+        material prop1;     // material name of this wall
+        motion rotAxis;     // motion component name 
+    }
+    wall1
+    {
+        type planeWall;         // type of the wall
+        p1 (-0.12 -0.12 0.0);   // first point of the wall
+        p2 ( 0.12 -0.12 0.0);   // second point
+        p3 ( 0.12  0.12 0.0);   // third point
+        p4 (-0.12  0.12 0.0);   // fourth point 
+        material prop1;         // material name of the wall  
+        motion rotAxis;         // motion component name 
+    }
+    wall2
+    {
+        type planeWall;
+        p1 (-0.12 -0.12 0.1);
+        p2 ( 0.12 -0.12 0.1);
+        p3 ( 0.12  0.12 0.1);
+        p4 (-0.12  0.12 0.1);
+        material prop1;
+        motion rotAxis;
+    }
+}
+```
+
 ## running the case 
 
 ## post processing 
