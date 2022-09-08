@@ -191,7 +191,33 @@ diameters 	(0.004);	// diameter of shapes
 materials	(prop1);	// material names for shapes 
 ```
 
+Other settings for the simulation can be set in file `settings/settingsDict`. The dictionary `domain` defines the a rectangular bounding box with two corner points for the simulation. Each particle that gets out of this box, will be deleted automatically. 
+
+<div align="center"> 
+in <b>settings/settingsDict</b> file
+</div>
+
+```C++
+dt              0.00001;    // time step for integration (s)
+startTime       0;          // start time for simulation 
+endTime         10;         // end time for simulation 
+saveInterval    0.1;        // time interval for saving the simulation
+timePrecision   6;          // maximum number of digits for time folder 
+g               (0 -9.8 0); // gravity vector (m/s2) 
+domain 
+{
+    min (-0.12 -0.12 0);
+    max (0.12   0.12 0.11);
+}
+integrationMethod         AdamsBashforth2;     // integration method 
+```
 
 ## running the case 
+The solver for this simulation is `sphereGranFlow`. Enter the following command in the terminal. Depending on the computational power, it may take a few minutes to a few hours to complete. 
+
+`> sphereGranFlow`
 
 ## post processing 
+After finishing the simulation, you can render the results in Paraview. To convert the results to VTK format, just enter the following command in the terminal. This will converts all the results (particles and geometry) to VTK format and store them in folder `VTK/`. 
+
+`> pFlowToVTK`
