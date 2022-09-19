@@ -17,7 +17,12 @@ sudo apt install libtbb-dev
 PhasicFlow uses CMake as the build system. you need to have CMake-3.22 or higher installed on your machine. you can either use the command line for setting-up the build system, or use `cmake-gui` to setup your build system through the GUI. 
 
 ### Step 1: Package check
-Make sure you have installed all the required packages on your computer (tbb and CMake and compilers). 
+Make sure you have installed all the required packages on your computer (tbb and CMake and compilers).
+ 
+**note:** You must have git installed on your computer. If it is not installed, enter the following command:
+```
+sudo apt install git
+```
 
 ### Step 2: Cloning Kokkos
 It is assumed that Kokkos source is located in the home folder of your OS. Clone the current version of Kokkos into your home folder:
@@ -27,7 +32,6 @@ mkdir Kokkos
 cd Kokkos
 git clone https://github.com/kokkos/kokkos.git
 ```
-
 or simply download and extract the source code of Kokkos in `~/Kokkos` folder. In the end, the top level CMakeLists.txt file should be located in `~/Kokkos/kokkos` folder. 
 
 ### Step 3: Cloning PhasicFlow
@@ -36,7 +40,7 @@ Create the PhasicFlow folder in your home folder and then clone the source code 
 cd ~
 mkdir PhasicFlow
 cd PhasicFlow
-git clone https://github.com/hamidrezanorouzi/phasicFlow.git
+git clone https://github.com/PhasicFlow/phasicFlow.git
 ```
 ### Step 4: Environmental variables
 In the terminal enter the following command:
