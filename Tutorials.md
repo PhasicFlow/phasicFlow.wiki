@@ -3,5 +3,6 @@ You will find a set of tutorials that show how to use various features of Phasic
 
 * sphereGranFlow
     * [Simulating a rotating drum](https://github.com/hamidrezanorouzi/phasicFlow/wiki/Simulating-a-rotating-drum)
+    * [Layered Packing of Particles in a Silo](https://github.com/PhasicFlow/phasicFlow/wiki/Layered-Packing-of-Particles-in-a-Silo)
 
 * iterateGeometry
