@@ -4,5 +4,5 @@ Setting up simulations requires providing text-based scripts that are located in
 
 
 ## Table of content:
-* [How to build phasicFlow?](https://github.com/PhasicFlow/phasicFlow/wiki/How-to-Build-PhasicFlow)
+* [How to build PhasicFlow?](https://github.com/PhasicFlow/phasicFlow/wiki/How-to-Build-PhasicFlow)
 * [How to use PhasicFlow?](https://github.com/PhasicFlow/phasicFlow/wiki/Tutorials)
