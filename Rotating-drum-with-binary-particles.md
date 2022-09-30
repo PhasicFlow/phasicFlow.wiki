@@ -62,7 +62,9 @@ positionParticles
 }
 ```
 
-In dictionary `setFields` located in file `settings/particlesDict`, you define the initial `velocity`, `acceleration`, `rotVelocity`, and  `shapeName` fields for all 30000 particles in the simulation. In `selectors` dictionary, you can select  subsets of particles and set the field value for these subsets. In `shapeAssigne` sub-dictionary, the `rangeAll` selector is defined. It defines a range with `begin` (begin index), `end` (end index) and `stride` to select particles. And in `fieldValue` sub-dictionary, the fields values for selected particles are set (any number of field values can be set here). 
+In dictionary `setFields` located in file `settings/particlesDict`, you define the initial `velocity`, `acceleration`, `rotVelocity`, and  `shapeName` fields for all 30000 particles in the simulation. In `selectors` dictionary, you can select  subsets of particles and set the field value for these subsets. In `shapeAssigne` sub-dictionary, the `selectRange` selector is defined. It defines a range with `begin` (begin index), `end` (end index) and `stride` to select particles. And in `fieldValue` sub-dictionary, the fields values for selected particles are set (any number of field values can be set here).
+
+**Note:** Other selectors are: `selectBox` that selects particles inside a box and `randomSelect` that selects particles randomly from a given index range. 
 
 <div align="center"> 
 in <b>settings/particlesDict</b> file
@@ -88,8 +90,8 @@ setFields
     {
         shapeAssigne
         {
-            selector     rangeAll; // type of point selector
-            rangeAllInfo
+            selector     selectRange; // type of point selector
+            selectRangeInfo
             {
                 begin   0;            // begin index of points
                 end     30000;        // end index of points 
