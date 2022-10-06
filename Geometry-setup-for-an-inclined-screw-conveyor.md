@@ -1,6 +1,12 @@
 # Problem definition
+In some situations, the geometry setup for a DEM simulation requires time to adjust all the surfaces at the right place, test the motion model to see if we see the desired behavior and etc. `iterateGeometry` is a solver designed for this purpose. With this solver, you only need to provide the script files that are used for geometry setup. This solver loads the geometry and iterates (perform simulation without particles) based on the values you provided in file `settings/settingsDict`. Here we are looking at geometry setup for an screw conveyor in which its screw rotates at 30 rpm. 
+
+
+***
 
 # Case setup
+
+In PhasecFlow, you can provide the surfaces for the geometry in two ways: built-in models that produces simple surfaces like plane or cylindrical shells for you; and/or stl file which provides information for a surface composed of triangles. A combination of both can be used in a simulation. Here we use stl file reader to load surfaces into the simulation.  
 
 ```C++
 // motion model: rotating object around an axis
