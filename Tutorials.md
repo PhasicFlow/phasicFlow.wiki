@@ -5,6 +5,6 @@ You will find a set of tutorials that show how to use various features of Phasic
     * [Simulating a rotating drum](https://github.com/hamidrezanorouzi/phasicFlow/wiki/Simulating-a-rotating-drum)
     * [Simulating a rotating drum containing particles with two different sizes](https://github.com/PhasicFlow/phasicFlow/wiki/Rotating-drum-with-binary-particles)
     * [Layered Packing of Particles in a Silo](https://github.com/PhasicFlow/phasicFlow/wiki/Layered-Packing-of-Particles-in-a-Silo)
-
 * iterateGeometry
+    * [Inclined screw conveyor](https://github.com/PhasicFlow/phasicFlow/wiki/Geometry-setup-for-an-inclined-screw-conveyor)
 * postprocessPhasicFlow
