@@ -6,7 +6,15 @@ In some situations, the geometry setup for a DEM simulation requires time to adj
 
 # Case setup
 
-In PhasecFlow, you can provide the surfaces for the geometry in two ways: built-in models that produces simple surfaces like plane or cylindrical shells for you; and/or stl file which provides information for a surface composed of triangles. A combination of both can be used in a simulation. Here we use stl file reader to load surfaces into the simulation.  
+In PhasecFlow, you can provide the surfaces for the geometry in two ways: built-in models that produces simple surfaces like plane or cylindrical shells for you; and/or stl file which provides information for a surface composed of triangles. A combination of both can be used in a simulation. Here we use stl file reader to load surfaces into the simulation.
+
+[Simulation case setup files can be found in tutorials/iterateGeometry folder.](https://github.com/PhasicFlow/phasicFlow/tree/main/tutorials/iterateGeometry)  
+
+In file `settings/geometryDict`, you can define the surface and their motion model in the simulation. The `motionModel` is `rotatingAxisMotion` in which objects rotates around an axis of rotation with a specified rotational velocity. In `rotatingAxisMotionInfo` dictionary, one motion component is defined, `rotAxis`. `p1` and `p2` define the end points of the screw (axis of conveyor) and `omega` defines the rotational velocity in rad/s. 
+
+<div align="center"> 
+in <b>settings/geometryDict</b> file
+</div>
 
 ```C++
 // motion model: rotating object around an axis
@@ -26,11 +34,12 @@ rotatingAxisMotionInfo
 }
 ```
 
+In dictionary `surfaces`, 5 surface are loaded into the simulation that comprise the whole geometry of the conveyor. The stl files should be in ASCII format and they should be stored in `./stl/` folder alongside `settings` and `caseSetup` folders. surfaces `rod` and `helix`, which comprise the screw, move (rotate) based on the `rotAxis` motion component. The rest of surfaces are fixed and we use `none` for their motion model. 
 
 ```C++
 surfaces
 {
-    rod  // the main axis 
+    rod  // the cylindrical rod for screw
     {
         type      stlWall;    // type of the wall
         file      rod.stl;    // file name in ./stl/ folder
@@ -38,21 +47,21 @@ surfaces
         motion    rotAxis;    // motion component name 
     }
 
-    helix
+    helix // the helix for the screw
     {
         type      stlWall;    // type of the wall
         file      helix.stl;  // file name in ./stl/ folder        
         material  wallMat;    // material name of this wall
         motion    rotAxis;    // motion component name 
     }
-    shell  // shell for conveyor
+    shell  // shell (through) for the conveyor
     {
         type      stlWall;    // type of the wall
         file      shell.stl;  // file name in ./stl/ folder        
         material  wallMat;    // material name of this wall
         motion    none;       // no motion (not moving) 
     }
-    leg  // leg under the conveyor
+    leg  // leg/support under the conveyor
     {
         type      stlWall;    // type of the wall
         file      leg.stl;    // file name in ./stl/ folder        
