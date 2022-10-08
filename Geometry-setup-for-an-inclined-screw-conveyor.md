@@ -1,6 +1,13 @@
 # Problem definition
 In some situations, the geometry setup for a DEM simulation requires time to adjust all the surfaces at the right place, test the motion model to see if we see the desired behavior and etc. `iterateGeometry` is a solver designed for this purpose. With this solver, you only need to provide the script files that are used for geometry setup. This solver loads the geometry and iterates (perform simulation without particles) based on the values you provided in file `settings/settingsDict`. Here we are looking at geometry setup for an screw conveyor in which its screw rotates at 30 rpm. 
 
+<div align="center"><b>
+a view of the inclined screw conveyor</b>
+</div>
+<div align="center">
+<img src="https://github.com/PhasicFlow/phasicFlow/blob/media/media/inclinedConveyor.png" width="600">
+</div>
+
 
 ***
 
@@ -35,6 +42,10 @@ rotatingAxisMotionInfo
 ```
 
 In dictionary `surfaces`, 5 surface are loaded into the simulation that comprise the whole geometry of the conveyor. The stl files should be in ASCII format and they should be stored in `./stl/` folder alongside `settings` and `caseSetup` folders. surfaces `rod` and `helix`, which comprise the screw, move (rotate) based on the `rotAxis` motion component. The rest of surfaces are fixed and we use `none` for their motion model. 
+
+<div align="center"> 
+in <b>settings/geometryDict</b> file
+</div>
 
 ```C++
 surfaces
@@ -79,4 +90,14 @@ surfaces
 ```
 
 # Running the simulation 
+To run the simulation enter the following commands in the terminal with the case folder as its current working directory:
 
+`$ geometryPhasicFlow`
+
+`$ iterateGeometry`
+
+and after finishing the execution, enter the following command to convert the results into VTK format. 
+
+`$ pFlowToVTK --no-particles`
+
+the flag `--no-particles` indicates that the conversion is done assuming no particle in the simulation. 
