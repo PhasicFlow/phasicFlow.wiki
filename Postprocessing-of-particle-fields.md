@@ -9,7 +9,7 @@ where denominator depends on the type of operation we are performing:
 * If we are performing `averageMask` operation, $denominator = \sum _ {i} 1, i\in cell$, and  $i\in mask$
 
 # Problem definition
-We are simulating a 
+We are going to post-process the simulation results of the case [rotating drum with binary particles](https://github.com/PhasicFlow/phasicFlow/wiki/Rotating-drum-with-binary-particles). We calculate the spatial average velocity of particles and concentration (number-based) of small particles in the drum.   
 
 <div align="center"><b>
 Post processing of the particle fields yields some new space-averaged fields </b>
@@ -21,3 +21,5 @@ Post processing of the particle fields yields some new space-averaged fields </b
 </div>
 
 ***
+
+# Case setup
