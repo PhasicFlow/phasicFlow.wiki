@@ -8,3 +8,4 @@ You will find a set of tutorials that show how to use various features of Phasic
 * iterateGeometry
     * [Inclined screw conveyor](https://github.com/PhasicFlow/phasicFlow/wiki/Geometry-setup-for-an-inclined-screw-conveyor)
 * postprocessPhasicFlow
+    * [Postprocessing of particle fields](https://github.com/PhasicFlow/phasicFlow/wiki/Postprocessing-of-particle-fields)
