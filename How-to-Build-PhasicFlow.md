@@ -6,13 +6,13 @@ PhasicFlow uses [Kokkos]( https://github.com/kokkos/kokkos) as the backend for p
 ### CMake
 You also need to have CMake-3.22 or higher installed on your computer.
 
-### tbb
-For Ubuntu 20.04 LTS or later versions, some parallel algorithms rely on tbb parallel library (C++ parallel backend). This dependency will be removed soon. Use e following commands to install it:
+### tbb (2020.1-2 or higher)
+For **Ubuntu 20.04 LTS or higher versions**, you can install tbb using official repository apt. For now, some parallel algorithms on host side rely on tbb parallel library (C++ parallel backend). Use e following commands to install it:
 ```
 sudo apt update
 sudo apt install libtbb-dev
 ```
-If you are compiling on Ubuntu-18.04 LTS, you need to enter the following commands to get the right version of tbb:
+If you are compiling on **Ubuntu-18.04 LTS**, you need to enter the following commands to get the right version (2020.1-2 or higher) of tbb:
 ```
 wget "http://archive.ubuntu.com/ubuntu/pool/universe/t/tbb/libtbb2_2020.1-2_amd64.deb"
 sudo dpkg --install libtbb2_2020.1-2_amd64.deb
