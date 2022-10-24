@@ -8,7 +8,7 @@ The execution time for one second of simulation was measured for various number 
 
 <div align="center"> execution time vs. number of particles
 
-![](https://github.com/hamidrezanorouzi/phasicFlow/blob/media/media/numParticles.png)
+![](https://github.com/PhasicFlow/phasicFlow/blob/media/media/numParticles.png)
 </div>
 
 ### Scalability with respect to number of CPU cores 
@@ -16,7 +16,7 @@ For three different problem sizes, we tested the performance of PhasicFlow with 
 
 <div align="center"> execution time vs. number of cores
 
-![](https://github.com/hamidrezanorouzi/phasicFlow/blob/media/media/numCores.png)
+![](https://github.com/PhasicFlow/phasicFlow/blob/media/media/numCores.png)
 </div>
 
 ### Execution time vs problem size
@@ -24,5 +24,5 @@ It is important for us to know at which problem size we are using the highest co
 
 <div align="center"> execution time per particle
 
-![](https://github.com/hamidrezanorouzi/phasicFlow/blob/media/media/perParticle.png)
+![](https://github.com/PhasicFlow/phasicFlow/blob/media/media/perParticle.png)
 </div>
