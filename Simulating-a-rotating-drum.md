@@ -3,7 +3,7 @@ The problem is to simulate a rotating drum with the diameter 0.24 m and the leng
 <div align="center"><b>
 a view of rotating drum
 
-![](https://github.com/hamidrezanorouzi/phasicFlow/blob/media/media/rotating-drum-s.png)
+![](https://github.com/PhasicFlow/phasicFlow/blob/media/media/rotating-drum-s.png)
 </b></div>
 
 ***
@@ -11,7 +11,7 @@ a view of rotating drum
 ## Setting up the case 
 PhasicFlow simulation case setup is based on the text-based scripts that we provide in two folders located in the simulation case folder: `settings` and `caseSetup`. All the commands should be entered in the terminal while the current working directory is the simulation case folder (at the top of the `caseSetup` and `settings`).
 
-[Simulation case setup files can be found in tutorials/sphereGranFlow folder.](https://github.com/hamidrezanorouzi/phasicFlow/tree/main/tutorials/sphereGranFlow/rotatingDrumSmall)
+[Simulation case setup files can be found in tutorials/sphereGranFlow folder.](https://github.com/PhasicFlow/phasicFlow/tree/main/tutorials/sphereGranFlow/rotatingDrumSmall)
 
 ### Creating particles
 
