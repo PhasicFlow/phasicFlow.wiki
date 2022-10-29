@@ -3,6 +3,12 @@ You can build PhasicFlow for different hardware, CPU or GPU, depending on the co
 # Required packages
 PhasicFlow uses [Kokkos]( https://github.com/kokkos/kokkos) as the backend for parallelization. So, you need to have a copy of the source code in the machine alongside PhasicFlow. The make system is adjusted in a way so you do not need to separately compile Kokkos and the required source code files from Kokkos are compiled alongside the PhasicFlow.
 
+### g++ (C++ compiler)
+The code is tested with g++ (gnu C++ compiler). The standard version of g++ on Ubuntu 18.04 LTS or upper is sufficient for compiling. If it is not installed on your operating system, enter the following command:
+
+``` sudo apt install g++```
+
+
 ### CMake
 You also need to have CMake-3.22 or higher installed on your computer.
 
