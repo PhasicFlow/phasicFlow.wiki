@@ -36,3 +36,13 @@ Each surface is associated with a motion component that is constructed based on 
 * Adams-Moulton fourth order, **O(h<sup>4</sup>).**
 * Adams-Moulton fifth order, **O(h<sup>5</sup>).**
 
+# Contact Search
+Two options methods can be used: 
+* **For system with single size or narrow size distribution,** `NBS` with `cellMapping`: NBS for particle-particle and cell-mapping for particle-wall contacts
+* **For system with wide size distribution,** `multiGridNBS` and `multiGridMapping`: multi-grid NBS for particle-particle and multi-grid mapping for particle-wall contacts
+
+# Particle insertion
+Any number of regions in the simulation domain can be defined for inserting particles through them. 
+
+# Post-processing
+You can convert the results to VTK to be visualized in Paraview. You can also use `postprocessPhasicFlow` tool to perform some averaging or summation over particles fields based on their position in a rectangular cell (spacial averaging). 
