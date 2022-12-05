@@ -16,7 +16,8 @@ The code is tested with g++ (gnu C++ compiler). The standard version of g++ on U
 
 ``` 
 sudo apt update
-sudo apt install g++```
+sudo apt install g++
+```
 
 
 ### CMake
