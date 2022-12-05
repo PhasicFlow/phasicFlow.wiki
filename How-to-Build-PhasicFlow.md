@@ -22,6 +22,10 @@ sudo apt install g++
 
 ### CMake
 You also need to have CMake-3.22 or higher installed on your computer.
+``` 
+sudo apt update
+sudo apt install cmake
+```
 
 ### tbb (2020.1-2 or higher)
 For **Ubuntu 20.04 LTS or higher versions**, you can install tbb using official repository apt. For now, some parallel algorithms on host side rely on tbb parallel library (C++ parallel backend). Use e following commands to install it:
