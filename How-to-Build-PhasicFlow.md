@@ -40,6 +40,8 @@ sudo dpkg --install libtbb2_2020.1-2_amd64.deb
 wget "http://archive.ubuntu.com/ubuntu/pool/universe/t/tbb/libtbb-dev_2020.1-2_amd64.deb"
 sudo dpkg --install libtbb-dev_2020.1-2_amd64.deb
 ```
+### Cuda
+If you want to build PhasicFlow to be executed on an nvidia-GPU, you need to install the latest version of Cuda compiler, which is compatible with your hardware and OS, on your computer. 
 
 # How to build? 
 PhasicFlow uses CMake as the build system. you need to have CMake-3.22 or higher installed on your machine. you can either use the command line for setting-up the build system, or use `cmake-gui` to setup your build system through the GUI. 
