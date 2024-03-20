@@ -1,4 +1,4 @@
-# How to build PhasicFlow {#howToBuildPhasicFlow}
+# How to build PhasicFlow (version-0.1)
 
 You can build PhasicFlow for CPU or GPU. You can have a single build or oven multiple builds on a machine. Here you learn how to have a single build of PhasicFlow, in various modes of execution. 
 
@@ -71,13 +71,15 @@ $ git clone https://github.com/kokkos/kokkos.git
 ```
 or simply download and extract the source code of Kokkos in `~/Kokkos` folder. In the end, the top level CMakeLists.txt file should be located in `~/Kokkos/kokkos` folder. 
 
-### Step 3: Cloning PhasicFlow
+### Step 3: Downloading PhasicFlow-v-0.1
 Create the PhasicFlow folder in your home folder and then clone the source code into that folder:
 ```
 $ cd ~
 $ mkdir PhasicFlow
 $ cd PhasicFlow
-$ git clone https://github.com/PhasicFlow/phasicFlow.git
+$ wget 'https://github.com/PhasicFlow/phasicFlow/archive/refs/tags/v-0.1.tar.gz'
+$ tar -xzf v-0.1.tar.gz
+$ mv phasicFlow-v-0.1/ phasicFlow
 ```
 ### Step 4: Environmental variables
 Opne the bashrc file using the following command:
