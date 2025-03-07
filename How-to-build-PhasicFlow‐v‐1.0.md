@@ -65,7 +65,7 @@ In a **new terminal** enter the following commands:
 cd ~/PhasicFlow/phasicFlow
 mkdir build
 cd build
-cmake ../ -DpFlow_Build_Serial=On
+cmake ../ -DpFlow_Build_Serial=On -DCMAKE_BUILD_TYPE=Release
 make install
 ```
 For faster builds, use `make install -j`. This will use all the CPU cores on your computer for building. 
@@ -76,7 +76,7 @@ For faster builds, use `make install -j`. This will use all the CPU cores on you
 cd ~/PhasicFlow/phasicFlow
 mkdir build
 cd build
-cmake ../ -DpFlow_Build_OpenMP=On
+cmake ../ -DpFlow_Build_OpenMP=On -DCMAKE_BUILD_TYPE=Release
 make install
 ```
 
@@ -86,7 +86,8 @@ make install
 cd ~/PhasicFlow/phasicFlow
 mkdir build
 cd build
-cmake ../ -DpFlow_Build_Cuda=On
+cmake ../ -DpFlow_Build_Cuda=On -DCMAKE_BUILD_TYPE=Release
+cmake ../ -DpFlow_Build_Cuda=On -DCMAKE_BUILD_TYPE=Release
 make install
 ```
 
