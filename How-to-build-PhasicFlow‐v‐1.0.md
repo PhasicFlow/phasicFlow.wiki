@@ -64,7 +64,7 @@ Follow one of the followings to build PhasicFlow for one mode of execution.
 #### Serial build for CPU
 In a **new terminal** enter the following commands:
 ```bash
-cd ~/PhasicFlow/phasicFlow
+cd ~/PhasicFlow/phasicFlow-v-1.0
 mkdir build
 cd build
 cmake ../ -DpFlow_Build_Serial=On -DCMAKE_BUILD_TYPE=Release
@@ -75,7 +75,7 @@ For faster builds, use `make install -j`. This will use all the CPU cores on you
 #### OpenMP build for CPU
 
 ```bash
-cd ~/PhasicFlow/phasicFlow
+cd ~/PhasicFlow/phasicFlow-v-1.0
 mkdir build
 cd build
 cmake ../ -DpFlow_Build_OpenMP=On -DCMAKE_BUILD_TYPE=Release
@@ -85,7 +85,7 @@ make install
 #### GPU build for parallel execution on CUDA-enabled GPUs
 
 ```bash
-cd ~/PhasicFlow/phasicFlow
+cd ~/PhasicFlow/phasicFlow-v-1.0
 mkdir build
 cd build
 cmake ../ -DpFlow_Build_Cuda=On -DCMAKE_BUILD_TYPE=Release
