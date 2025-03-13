@@ -68,7 +68,7 @@ cd ~/PhasicFlow/phasicFlow-v-1.0
 mkdir build
 cd build
 cmake ../ -DpFlow_Build_Serial=On -DCMAKE_BUILD_TYPE=Release
-make install
+make install -j4
 ```
 For faster builds, use `make install -j`. This will use all the CPU cores on your computer for building. 
 
@@ -79,7 +79,7 @@ cd ~/PhasicFlow/phasicFlow-v-1.0
 mkdir build
 cd build
 cmake ../ -DpFlow_Build_OpenMP=On -DCMAKE_BUILD_TYPE=Release
-make install
+make install -j4
 ```
 
 #### GPU build for parallel execution on CUDA-enabled GPUs
@@ -90,12 +90,12 @@ mkdir build
 cd build
 cmake ../ -DpFlow_Build_Cuda=On -DCMAKE_BUILD_TYPE=Release
 cmake ../ -DpFlow_Build_Cuda=On -DCMAKE_BUILD_TYPE=Release
-make install
+make install -j4
 ```
 
 After building, `bin`, `include`, and `lib` folders will be created in `~/PhasicFlow/phasicFlow-v-1.0/` folder. Now you are ready to use PhasicFlow.
 
-**note 1**: When compiling the code in parallel, you need to have enough RAM on your computer. As a rule, you need 1 GB free RAM per each processor in your computer for compiling in parallel.
+**note 1**: When compiling the code in parallel, you need to have enough RAM on your computer. As a rule, you need 1 GB free RAM per each processor on your computer for compiling in parallel.
 You may want to use fewer number of cores on your computer by using the following command:
 
 ```bash
