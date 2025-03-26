@@ -46,7 +46,7 @@ The code contribution may involve the following steps:
 
 * **Fork the repository:** Fork the PhasicFlow repository to your GitHub account.
 * **Create a branch:** Create a new branch for your changes.
-* **Follow coding guidelines:** Adhere to the coding style and guidelines used in the project.
+* **Follow coding guidelines:** Adhere to the [coding style and guidelines used in the project](https://github.com/PhasicFlow/phasicFlow/wiki/PhasicFlow-Coding-Style-Guidelines).
 * **Write tests:** Write unit tests for your code.
 * **Submit a pull request (PR):** Submit a pull request with a clear description of your changes.
 * **Discuss your changes:** Be prepared to discuss your changes and address any feedback from the maintainers.
