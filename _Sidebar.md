@@ -6,4 +6,5 @@
 * [Tutorials (compatible with v-1.0)](https://github.com/PhasicFlow/phasicFlow/wiki/Tutorials)
 * [Performance Test](https://github.com/PhasicFlow/phasicFlow/wiki/Performance-of-phasicFlow)
 * [How to contribute to PhasicFlow](https://github.com/PhasicFlow/phasicFlow/wiki/How-to-contribute-to-PhasicFlow)
+* [Coding Style Guidelines](https://github.com/PhasicFlow/phasicFlow/wiki/PhasicFlow-Coding-Style-Guidelines)
 * About PhasicFlow
