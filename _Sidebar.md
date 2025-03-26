@@ -5,4 +5,5 @@
   * [v-0.1](https://github.com/PhasicFlow/phasicFlow/wiki/How-to-Build-PhasicFlow)
 * [Tutorials (compatible with v-1.0)](https://github.com/PhasicFlow/phasicFlow/wiki/Tutorials)
 * [Performance Test](https://github.com/PhasicFlow/phasicFlow/wiki/Performance-of-phasicFlow)
+* [How to contribute to PhasicFlow](https://github.com/PhasicFlow/phasicFlow/wiki/How-to-contribute-to-PhasicFlow)
 * About PhasicFlow
