@@ -32,7 +32,7 @@ We're always looking for ways to enhance PhasicFlow. For [feature request](https
 
 ## 4. Tutorials and Simulation Case Setups
 
-Sharing your simulation setups and tutorials can help others learn and use PhasicFlow effectively. In the [Discussions](https://github.com/PhasicFlow/phasicFlow/discussions) section open a new thread for your proposal and we can discusse your it there. 
+Sharing your simulation setups and tutorials can help others learn and use PhasicFlow effectively. In the [Discussions](https://github.com/PhasicFlow/phasicFlow/discussions) section open a new thread for your proposal and we can discusse it there. 
 
 * **Create tutorials:** Write tutorials that explain how to use PhasicFlow for specific applications.
 * **Provide simulation case setups:** Share simplified simulation case setups that demonstrate the capabilities of PhasicFlow.
@@ -41,7 +41,7 @@ Sharing your simulation setups and tutorials can help others learn and use Phasi
 
 ## 5. Direct Code Contributions
 
-We encourage direct code contributions to add new features and improve the robustness and efficiency of PhasicFlow. For code contribution, direcelty contact us for more discussion and coordinations. 
+We encourage direct code contributions to add new features and improve the robustness and efficiency of PhasicFlow. For code contribution, direcelty contact us for more discussion and coordination. 
 The code contribution may involve the following steps: 
 
 * **Fork the repository:** Fork the PhasicFlow repository to your GitHub account.
