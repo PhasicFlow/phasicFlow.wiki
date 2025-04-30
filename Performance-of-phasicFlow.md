@@ -1,5 +1,3 @@
-# Performance-of-phasicFlow
-
 # Rotating Drum Benchmark (phasicFlow v-1.0)
 
 ## Overview
@@ -14,6 +12,7 @@ This benchmark compares the performance of phasicFlow with a well-stablished com
         <p>Figure 1. Commercial DEM simulation snapshot</p>
     </div>
 </div>
+
 
 <div align="center">
     <img src="./images/phasicFlow_snapshot.png" style="width: 400px;" />
