@@ -37,4 +37,5 @@ Tutorials focused on geometry handling and visualization:
 Tutorials focused on post-processing and analysis:
 
 - [Segregation Analysis](https://github.com/PhasicFlow/phasicFlow/blob/main/tutorials/postprocessPhasicFlow/segregation) - Demonstrates how to analyze particle segregation in simulation results
+- [Lacey Mixing Index Analysis](https://github.com/PhasicFlow/phasicFlow/blob/main/tutorials/postprocessPhasicFlow/LaceyMixingIndex) - Setup a case and calculates the Lacey Mixing Index (LMI) in a rotating drum filled with two types of particles during the simulaiton.
 
