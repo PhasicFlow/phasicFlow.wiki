@@ -43,14 +43,14 @@ Create the PhasicFlow folder in your home folder and then clone the source code 
 cd ~
 mkdir PhasicFlow
 cd PhasicFlow
-wget 'https://github.com/PhasicFlow/phasicFlow/archive/refs/tags/v-1.0.tar.gz'
-tar -xzf v-1.0.tar.gz
+git clone https://github.com/PhasicFlow/phasicFlow.git
+mv phasicFlow phasicFlow-v-1.0
 ```
 ### Step 3: Environmental variables
 Opne the bashrc file using the following command:
 
 ```bash
-gedit ~/.bashrc
+$ gedit ~/.bashrc
 ```
 
 and add the following line to the end of the file, **save** and **close** it.
@@ -81,7 +81,6 @@ For faster builds, use `make install -j`. This will use all the CPU cores on you
 cd ~/PhasicFlow/phasicFlow-v-1.0
 mkdir build
 cd build
-cmake ../ -DpFlow_Build_OpenMP=On -DCMAKE_BUILD_TYPE=Release
 cmake ../ -DpFlow_Build_OpenMP=On -DCMAKE_BUILD_TYPE=Release
 make install -j4
 ```
